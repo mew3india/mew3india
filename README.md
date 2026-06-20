@@ -11,7 +11,6 @@
 [![Twitter](https://img.shields.io/badge/X_(Twitter)-@Mew3India-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Mew3India)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-@mew3india-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/mew3india/)
 [![Instagram](https://img.shields.io/badge/Instagram-@mew3india-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mew3india?utm_source=qr&igsh=aHMwajVheXNkdWZv)
-[![Telegram](https://img.shields.io/badge/Telegram-Join_Chat-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mew3india)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Join_Community-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://chat.whatsapp.com/Jg9H4Khp9ZNL19k5BqugWi)
 
 </div>
@@ -327,7 +326,6 @@ We are committed to building an **inclusive, respectful, and empowering** commun
 | 🌐 Website | [mew3india.dev](https://mew3india.dev) |
 | 💬 Discord | [discord.gg/mew3india](https://discord.gg/mew3india) |
 | 📞 WhatsApp | [chat.whatsapp.com/Jg9H4Khp9ZNL19k5BqugWi](https://chat.whatsapp.com/Jg9H4Khp9ZNL19k5BqugWi) |
-| 📱 Telegram | [t.me/mew3india](https://t.me/mew3india) |
 | 💼 LinkedIn | [@mew3india](https://www.linkedin.com/company/mew3india/) |
 | 📸 Instagram | [@mew3india](https://www.instagram.com/mew3india?utm_source=qr&igsh=aHMwajVheXNkdWZv) |
 | 🐦 X (Twitter) | [@Mew3India](https://x.com/Mew3India) |
