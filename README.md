@@ -1,14 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=MEW3%20India&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=35&desc=India's%20Leading%20Web3%20%7C%20AI%20%7C%20Open%20Source%20Community&descAlignY=55&descAlign=50" width="100%"/>
-
-<br/>
-
-[![Contributors](https://img.shields.io/badge/Contributors-500%2B-blueviolet?style=for-the-badge&logo=github)](https://github.com/MEW3-India)
-[![Repositories](https://img.shields.io/badge/Repositories-50%2B-blue?style=for-the-badge&logo=github)](https://github.com/orgs/MEW3-India/repositories)
-[![Events](https://img.shields.io/badge/Events-20%2B-orange?style=for-the-badge&logo=eventbrite)](https://github.com/MEW3-India/events)
-[![Hackathons](https://img.shields.io/badge/Hackathons-5%2B-red?style=for-the-badge&logo=devpost)](https://github.com/MEW3-India/hackathons)
-[![Open Source](https://img.shields.io/badge/Open%20Source-❤️-green?style=for-the-badge&logo=opensourceinitiative)](https://github.com/MEW3-India/open-source-projects)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=MEW3%20India&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=45" width="100%"/>
 
 <br/>
 
@@ -16,12 +8,9 @@
 
 <br/>
 
-[![Website](https://img.shields.io/badge/🌐_Website-mew3india.dev-0A0A0A?style=for-the-badge)](https://mew3india.dev)
-[![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/mew3india)
 [![Twitter](https://img.shields.io/badge/X_(Twitter)-@MEW3India-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MEW3India)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-MEW3_India-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/company/mew3india)
 [![Telegram](https://img.shields.io/badge/Telegram-Join_Chat-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mew3india)
-[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@MEW3India)
 
 </div>
 
